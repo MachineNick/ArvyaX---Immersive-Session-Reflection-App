@@ -1,0 +1,62 @@
+[
+  {
+    "id": "1",
+    "title": "Forest Focus",
+    "tag": "Focus",
+    "duration": 180,
+    "description": "Immerse yourself in the gentle sounds of a peaceful forest. Perfect for deep work and concentration.",
+    "thumbnail": "forest.jpg",
+    "audioFile": "forest_ambience.mp3",
+    "sensoryRecipe": ["Breeze", "Warm Light", "Soft Rain", "Binaural"]
+  },
+  {
+    "id": "2",
+    "title": "Ocean Calm",
+    "tag": "Calm",
+    "duration": 240,
+    "description": "Let the rhythmic waves wash away your stress and bring you to a state of deep relaxation.",
+    "thumbnail": "ocean.jpg",
+    "audioFile": "ocean_waves.mp3",
+    "sensoryRecipe": ["Breeze", "Mist", "Soft Light"]
+  },
+  {
+    "id": "3",
+    "title": "Night Rest",
+    "tag": "Sleep",
+    "duration": 300,
+    "description": "Drift into peaceful slumber with gentle night sounds and calming frequencies.",
+    "thumbnail": "night.jpg",
+    "audioFile": "night_ambience.mp3",
+    "sensoryRecipe": ["Soft Light", "Binaural", "Gentle Wind"]
+  },
+  {
+    "id": "4",
+    "title": "Mountain Reset",
+    "tag": "Reset",
+    "duration": 150,
+    "description": "Reset your mind with the crisp, clear energy of mountain air and distant echoes.",
+    "thumbnail": "mountain.jpg",
+    "audioFile": "mountain_ambience.mp3",
+    "sensoryRecipe": ["Breeze", "Cool Air", "Echo"]
+  },
+  {
+    "id": "5",
+    "title": "Garden Peace",
+    "tag": "Calm",
+    "duration": 200,
+    "description": "Find tranquility in a serene garden filled with birdsong and gentle rustling leaves.",
+    "thumbnail": "garden.jpg",
+    "audioFile": "garden_ambience.mp3",
+    "sensoryRecipe": ["Warm Light", "Breeze", "Birds"]
+  },
+  {
+    "id": "6",
+    "title": "Deep Work",
+    "tag": "Focus",
+    "duration": 180,
+    "description": "Enter a state of flow with carefully crafted soundscapes designed for productivity.",
+    "thumbnail": "workspace.jpg",
+    "audioFile": "focus_ambience.mp3",
+    "sensoryRecipe": ["Binaural", "White Noise", "Subtle Rhythm"]
+  }
+]
